@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# No subir datos personales o bases de datos sin autorización.
+# Mantén los CSV originales fuera del repositorio si tienen restricciones.
+data/raw/*.csv
+data/processed/*.csv
+outputs/*.csv
+outputs/figures/*.png
